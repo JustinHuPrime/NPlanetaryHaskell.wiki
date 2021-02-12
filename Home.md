@@ -87,6 +87,6 @@ Torchship  | 8               | infinite      | 10             | 400
 
 Transports, packets, tankers, and liners are civilian ships, while corvettes, destroyers, cruisers, battleships, and torchships are considered warships.
 
-# Ordnance
-
 # Bases
+
+# Prospecting
