@@ -1,0 +1,1 @@
+NPlanetary is an electronic board game based loosely off of the pen-and-paper board game Triplanetary.
